@@ -1,0 +1,28 @@
+{
+    "name": "Crawl4AIAgent",
+    "displayName": "网页查询Agent",
+    "description": "支持网页内容抓取和分析",
+    "agentType": "mcp",
+    "entryPoint": {
+      "module": "mcpserver.agent_crawl4ai.crawl4ai_agent",
+      "class": "Crawl4AIAgent"
+    },
+    "capabilities": {
+      "invocationCommands": [
+        {
+          "command": "crawl_webpage",
+          "description": "抓取网页内容",
+          "example": "{\"tool_name\": \"crawl_webpage\", \"url\": \"https://example.com\"}"
+        }
+      ]
+    },
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "tool_name": {"type": "string"},
+        "url": {"type": "string"}
+      },
+      "required": ["tool_name", "url"]
+    }
+  }
+  

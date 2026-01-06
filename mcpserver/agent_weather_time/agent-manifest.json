@@ -1,0 +1,47 @@
+{
+    "name": "WeatherTimeAgent",
+    "displayName": "天气时间Agent",
+    "description": "支持今日天气查询、未来天气预报查询、时间查询",
+    "agentType": "mcp",
+    "entryPoint": {
+      "module": "mcpserver.agent_weather_time.agent_weather_time",
+      "class": "WeatherTimeAgent"
+    },
+    "capabilities": {
+      "invocationCommands": [
+        {
+          "command": "today_weather",
+          "description": "查询今日天气信息",
+          "example": "{\"tool_name\": \"today_weather\", \"city\": \"北京 北京\"}"
+        },
+        {
+          "command": "time",
+          "description": "查询时间信息",
+          "example": "{\"tool_name\": \"time\"}"
+        },
+        {
+          "command": "forecast_weather",
+          "description": "查询未来天气预报",
+          "example": "{\"tool_name\": \"forecast_weather\", \"city\": \"北京 北京\"}"
+        },
+        {
+          "command": "current_weather",
+          "description": "查询当前天气信息",
+          "example": "{\"tool_name\": \"current_weather\", \"city\": \"北京 北京\"}"
+        },
+        {
+          "command": "future_weather",
+          "description": "查询未来天气预报",
+          "example": "{\"tool_name\": \"future_weather\", \"city\": \"北京 北京\"}"
+        }
+      ]
+    },
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "tool_name": {"type": "string"},
+        "city": {"type": "string"}
+      },
+      "required": ["tool_name"]
+    }
+  }

@@ -1,0 +1,12 @@
+[
+  {
+    "role": "user",
+    "content": "你好",
+    "timestamp": "2025-09-11 12:17:33"
+  },
+  {
+    "role": "assistant",
+    "content": "有道理！ 你好",
+    "timestamp": "2025-09-11 12:27:31"
+  }
+]

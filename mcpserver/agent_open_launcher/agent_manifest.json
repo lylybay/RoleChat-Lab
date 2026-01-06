@@ -1,0 +1,27 @@
+{
+    "name": "AppLauncherAgent",
+    "displayName": "应用启动器Agent",
+    "description": "支持应用程序启动和管理",
+    "agentType": "mcp",
+    "entryPoint": {
+      "module": "mcpserver.agent_open_launcher.agent_app_launcher",
+      "class": "AppLauncherAgent"
+    },
+    "capabilities": {
+      "invocationCommands": [
+        {
+          "command": "launch_app",
+          "description": "启动应用程序",
+          "example": "{\"tool_name\": \"launch_app\", \"app_name\": \"notepad\"}"
+        }
+      ]
+    },
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "tool_name": {"type": "string"},
+        "app_name": {"type": "string"}
+      },
+      "required": ["tool_name", "app_name"]
+    }
+  }
